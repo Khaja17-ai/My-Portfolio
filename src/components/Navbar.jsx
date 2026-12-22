@@ -1,14 +1,12 @@
-import { NavLink } from 'react-router-dom';
-
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <div className="logo">Moinuddin.dev</div>
+      <a href="#home" className="logo">SKM</a>
       <ul className="nav-links">
-        <li><NavLink to="/">Home</NavLink></li>
-        <li><NavLink to="/about">About</NavLink></li>
-        <li><NavLink to="/projects">Projects</NavLink></li>
-        <li><NavLink to="/contact">Contact</NavLink></li>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   );

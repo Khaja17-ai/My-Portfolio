@@ -9,7 +9,7 @@ export default function Contact() {
   };
 
   return (
-    <section className="page">
+    <section id="contact" className="page">
       <h2 className="section-title">Get In <span className="highlight">Touch</span></h2>
       <p style={{ color: '#cbd5e1' }}>Have a question or want to collaborate? Send me a message.</p>
 

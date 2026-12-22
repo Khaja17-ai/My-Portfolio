@@ -15,7 +15,7 @@ export default function Projects() {
   ];
 
   return (
-    <section className="page">
+    <section id="projects" className="page">
       <h2 className="section-title">My <span className="highlight">Projects</span></h2>
       <div className="grid">
         {projectList.map((project, index) => (

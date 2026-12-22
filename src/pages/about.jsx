@@ -2,7 +2,7 @@ export default function About() {
   const skills = ['Python', 'JavaScript', 'React', 'Next.js', 'Streamlit', 'Git & GitHub', 'Machine Learning', 'Data Structures'];
 
   return (
-    <section className="page">
+    <section id="about" className="page">
       <h2 className="section-title">About <span className="highlight">Me</span></h2>
       <p style={{ color: '#cbd5e1', maxWidth: '700px', marginBottom: '2rem' }}>
         I am pursuing a Bachelor's degree in Computer Science and Engineering with a specialization
